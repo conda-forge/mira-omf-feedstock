@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mira-omf
-  version: "3.3.2"
+  version: "3.5.0"
   python_min: '3.10'
   module_name: omf
 
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://github.com/MiraGeoscience/omf/archive/v${{ version }}.tar.gz
-  sha256: 6efdeb9ab8abeb0ce15822bede4ed9a71c9df2fb065474d20eda5efd7779c54d
+  sha256: 9fb369ff6c3ffe0f9399ccb099dc74ea3e2be3ee1dd8e59d995a30ab38d98d3a
 
 build:
   number: 0
